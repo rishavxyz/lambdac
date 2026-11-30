@@ -1,0 +1,23 @@
+main.container {
+  max-width: 48rem;
+  padding-block: 3rem;
+}
+
+input[type='text'],
+textarea {
+  font-family: var(--pico-font-family-monospace);
+}
+
+textarea {
+  min-height: 16rem;
+  resize: vertical;
+}
+
+small[role='alert'] {
+  color: var(--pico-del-color);
+}
+
+footer li {
+  padding-bottom: 0;
+}
+
