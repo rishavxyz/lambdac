@@ -1,5 +1,7 @@
 # lambdac
 
+Lambda Calculus Interpreter
+
 To install dependencies:
 
 ```bash
